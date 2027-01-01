@@ -1,0 +1,6 @@
+{
+  "name": "CYPERS",
+  "description": "Çocukları siber zorbalığa karşı bilinçlendiren oyunlaştırılmış modern web uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

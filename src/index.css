@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --cypers-canvas: #0d1323;
+    --cypers-surface: #131c31;
+    --cypers-surface-elevated: #18233d;
+    --cypers-border: #223052;
+    --cypers-border-strong: #2d406b;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #0d1323;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Synkra-inspired subtle architectural surface & hairline grid */
+.synkra-card {
+  background-color: #131c31;
+  border: 1px solid #223052;
+  transition: border-color 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.synkra-card-interactive:hover {
+  border-color: #344a7c;
+  background-color: #162139;
+  transform: translateY(-2px);
+}
+
+.synkra-grid-bg {
+  background-image: linear-gradient(to right, rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Tactile 3D game button press effect (refined for Synkra precision) */
+.game-btn-primary {
+  background: #f59e0b;
+  color: #1a1608;
+  border-bottom: 3px solid #b45309;
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.14s ease, border-bottom-width 0.14s ease;
+}
+.game-btn-primary:hover {
+  background: #fbbf24;
+  transform: translateY(-1px);
+}
+.game-btn-primary:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+.game-btn-mint {
+  background: #14b8a6;
+  color: #042f2e;
+  border-bottom: 3px solid #0f766e;
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.14s ease, border-bottom-width 0.14s ease;
+}
+.game-btn-mint:hover {
+  background: #2dd4bf;
+  transform: translateY(-1px);
+}
+.game-btn-mint:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+.game-btn-dark {
+  background: #18233d;
+  color: #f1f5f9;
+  border: 1px solid #26365c;
+  border-bottom: 3px solid #0b101d;
+  transition: transform 0.14s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.14s ease;
+}
+.game-btn-dark:hover {
+  background: #1f2d4f;
+  transform: translateY(-1px);
+}
+.game-btn-dark:active {
+  transform: translateY(2px);
+}
+
+/* Idle gentle floating animation for 2D companion character */
+@keyframes character-idle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(0.6deg);
+  }
+}
+
+.animate-character-idle {
+  animation: character-idle 3.8s ease-in-out infinite;
+}
+
+@keyframes podium-pulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.75;
+    transform: scale(1.04);
+  }
+}
+
+.animate-podium-pulse {
+  animation: podium-pulse 3.8s ease-in-out infinite;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1323;
+}
+::-webkit-scrollbar-thumb {
+  background: #223052;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #304473;
+}
